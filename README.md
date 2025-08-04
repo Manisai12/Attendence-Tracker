@@ -132,8 +132,13 @@ your_custom_jwt_secret_key with a secure secret key for JWT authentication
 
 universitycode : CODE123 FOR ADMIN ONLY 
 ```
+## Contributors
+- [@uday](https://github.com/uday) 🧠
+- [@manisai12](https://github.com/manisai12) ✨
+
 
 if any problem please free to text me on gadigeuday111@gmail.com 
+
 
 
 
